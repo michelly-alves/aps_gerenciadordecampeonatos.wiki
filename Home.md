@@ -26,3 +26,6 @@ O software atende a diferentes grupos de pessoas:
 - **Agendamento de Partidas:** Permite agendar partidas de acordo com a disponibilidade das equipes e o formato do torneio.
 - **Registro de Resultados:** Permite registrar os resultados das partidas e atualiza automaticamente as tabelas de classificação.
 - **Estatísticas e Classificações:** Fornece estatísticas detalhadas das equipes ou jogadores e algumas informações básicas sobre a partida.
+
+## Equipe
+- Wytalo, Michelly, Alicya, Everton e Rodrigo.
