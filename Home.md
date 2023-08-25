@@ -46,5 +46,7 @@ O software atende a diferentes grupos de pessoas:
 
 - **Partida:** Um confronto esportivo entre dois times.
 
+- **Campeonato:** Um campeonato é uma competição esportiva ou evento organizado em que várias equipes ou competidores se enfrentam em uma série de partidas ou jogos com o objetivo de determinar um vencedor.
+
 ## Equipe
 - Wytalo, Michelly, Alicya, Everton e Rodrigo.
