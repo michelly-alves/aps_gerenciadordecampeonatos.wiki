@@ -36,7 +36,15 @@ O software atende a diferentes grupos de pessoas:
 
 - **Segurança de Dados:** Risco devido à segurança dos dados pessoais dos usuários. Garantir a privacidade e a proteção dos dados é fundamental para evitar problemas legais e perda de confiança dos usuários.
 
+## Glossário 
 
+- **Modalidade Esportiva:** O tipo de esporte em que a competição é realizada, como futebol, basquete, eSports, etc.
+
+- **Forma de Competição:** A estrutura de competição escolhida, como mata-mata, pontos corridos, grupos seguidos de mata-mata, etc.
+
+- **Time:** Uma equipe ou grupo de competidores.
+
+- **Partida:** Um confronto esportivo entre dois times.
 
 ## Equipe
 - Wytalo, Michelly, Alicya, Everton e Rodrigo.
