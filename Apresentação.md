@@ -1,4 +1,5 @@
-## Equipe
+# Equipe
+
 - Wytalo, Michelly, Alicya, Everton e Rodrigo.
 
 ## Cliente
