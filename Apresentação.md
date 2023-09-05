@@ -2,7 +2,7 @@
 
 * ### José Wytalo Adriano Pacifico
 * ### Maria Michelly Lima Alves
-* ### Alicya Alves Andrade 
+* ### Alycia Alves Andrade 
 * ### Antonio Everton Coelho Teixeira
 * ### Francisco Rodrigo Patrício
 
