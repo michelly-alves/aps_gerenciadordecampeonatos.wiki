@@ -16,19 +16,31 @@
    - Ator: Usuário
    - Descrição: Um usuário pode editar seu perfil, incluindo nome, e-mail, avatar e senha.
 
-**Casos de Uso Informais:**
+**Casos de uso informais**
 
-1. **Visualizar Estatísticas da Competição:**
-   Um usuário, ao acessar a aplicação, deseja verificar as estatísticas da competição em que está interessado. Ele navega até a página da competição específica e vê uma seção com estatísticas detalhadas, incluindo artilheiros, assistências, cartões amarelos e vermelhos, além de outras informações relevantes sobre o desempenho dos times e jogadores. Isso ajuda os fãs a acompanhar o progresso e o desempenho de seus times favoritos.
+**Criar Competição:**
 
-2. **Registro de Resultado de Partida por um Árbitro:**
-   Um árbitro que está supervisionando uma partida deseja registrar o resultado no sistema após o término do jogo. O árbitro faz login em sua conta de árbitro, seleciona a partida em questão e insere o placar final, detalhes sobre os gols marcados e outros eventos importantes que ocorreram durante o jogo. Isso assegura que os resultados das partidas sejam registrados com precisão no sistema.
+**Ator:** Administrador
 
-3. **Organização de Partidas Amistosas:**
-   Um usuário que é capitão de um time quer organizar uma partida amistosa com outro time. Ele inicia o processo de criação de partida, seleciona o time adversário e propõe datas disponíveis. O capitão do time adversário recebe uma notificação e aceita a proposta. Ambos concordam com a data, local e hora da partida, que é então adicionada ao calendário da aplicação. Isso facilita a organização de partidas não oficiais entre times.
+**Descrição:** Um administrador, que possui privilégios especiais na aplicação, pode criar uma nova competição. Para fazer isso, o administrador acessa o painel de administração, onde encontra a opção "Criar Competição". Ele preenche os campos obrigatórios, como nome, descrição, forma de competição (por exemplo, mata-mata, pontos corridos) e premiação. Após confirmar os detalhes, a competição é criada e listada na plataforma, tornando-se visível para os usuários.
 
-4. **Visualização de Detalhes de Competições Passadas:**
-   Um entusiasta de esportes deseja rever os detalhes de competições passadas para análise histórica. Ele navega até a seção de competições anteriores, seleciona uma competição específica e acessa informações sobre os times participantes, partidas realizadas, resultados, estatísticas de jogadores e premiações. Isso permite que os usuários revivam momentos memoráveis e comparem o desempenho de diferentes edições de competições.
+**Visualizar Detalhes da Partida:**
+
+**Ator:** Usuário
+
+**Descrição:** Um usuário, interessado em acompanhar os detalhes de uma partida específica, navega pela aplicação até a seção de "Partidas Agendadas" ou "Partidas Realizadas". Ao selecionar uma partida de seu interesse, ele acessa uma página detalhada da partida. Nessa página, o usuário encontra informações como data, horário, local da partida, bem como estatísticas de jogadores, placar final e um registro dos momentos em que ocorreram os pontos. Isso permite que os fãs e espectadores fiquem informados sobre o desempenho das equipes e jogadores.
+
+**Organizar Sorteio de Grupos:**
+
+**Ator:** Administrador
+
+**Descrição:** Um administrador, responsável pela organização da competição, realiza o sorteio automático dos grupos. Ele acessa a ferramenta de sorteio no painel de administração e configura as regras de distribuição dos times em grupos. O sistema então gera aleatoriamente a composição dos grupos, garantindo que as equipes sejam distribuídas de maneira justa. Após o sorteio, o administrador pode revisar e ajustar os grupos, se necessário, antes de finalizar a configuração da competição.
+
+**Excluir Conta de Usuário:**
+
+**Ator:** Usuário
+
+**Descrição:** Um usuário que deseja encerrar sua participação na plataforma tem a opção de solicitar a exclusão permanente de sua conta. Para fazer isso, o usuário acessa suas configurações de perfil e encontra a opção "Excluir Conta". Ao selecionar essa opção, ele é solicitado a confirmar a exclusão, pois isso resultará na remoção completa de todos os dados associados à sua conta, incluindo informações de perfil, histórico de partidas e competições. Após a confirmação, a conta é excluída e o usuário é desconectado permanentemente da aplicação.
 
 **Casos de Uso Completos:**
 
