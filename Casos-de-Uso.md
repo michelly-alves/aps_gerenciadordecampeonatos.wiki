@@ -18,21 +18,17 @@
 
 **Casos de Uso Informais:**
 
-5. **Criar Competição**
-   - Ator: Administrador
-   - Descrição: Um administrador pode criar uma nova competição, especificando detalhes como nome, descrição, forma de competição e premiação.
+1. **Visualizar Estatísticas da Competição:**
+   Um usuário, ao acessar a aplicação, deseja verificar as estatísticas da competição em que está interessado. Ele navega até a página da competição específica e vê uma seção com estatísticas detalhadas, incluindo artilheiros, assistências, cartões amarelos e vermelhos, além de outras informações relevantes sobre o desempenho dos times e jogadores. Isso ajuda os fãs a acompanhar o progresso e o desempenho de seus times favoritos.
 
-6. **Visualizar Detalhes da Partida**
-   - Ator: Usuário
-   - Descrição: Um usuário pode acessar informações detalhadas sobre uma partida específica, incluindo data, horário, local, estatísticas e pontuações.
+2. **Registro de Resultado de Partida por um Árbitro:**
+   Um árbitro que está supervisionando uma partida deseja registrar o resultado no sistema após o término do jogo. O árbitro faz login em sua conta de árbitro, seleciona a partida em questão e insere o placar final, detalhes sobre os gols marcados e outros eventos importantes que ocorreram durante o jogo. Isso assegura que os resultados das partidas sejam registrados com precisão no sistema.
 
-7. **Organizar Sorteio de Grupos**
-   - Ator: Administrador
-   - Descrição: O administrador pode organizar o sorteio automático de grupos para a competição, atribuindo times a grupos de acordo com as regras definidas.
+3. **Organização de Partidas Amistosas:**
+   Um usuário que é capitão de um time quer organizar uma partida amistosa com outro time. Ele inicia o processo de criação de partida, seleciona o time adversário e propõe datas disponíveis. O capitão do time adversário recebe uma notificação e aceita a proposta. Ambos concordam com a data, local e hora da partida, que é então adicionada ao calendário da aplicação. Isso facilita a organização de partidas não oficiais entre times.
 
-8. **Excluir Conta de Usuário**
-   - Ator: Usuário
-   - Descrição: Um usuário pode solicitar a exclusão permanente de sua conta, o que resultará na remoção de todos os dados associados a ela.
+4. **Visualização de Detalhes de Competições Passadas:**
+   Um entusiasta de esportes deseja rever os detalhes de competições passadas para análise histórica. Ele navega até a seção de competições anteriores, seleciona uma competição específica e acessa informações sobre os times participantes, partidas realizadas, resultados, estatísticas de jogadores e premiações. Isso permite que os usuários revivam momentos memoráveis e comparem o desempenho de diferentes edições de competições.
 
 **Casos de Uso Completos:**
 
