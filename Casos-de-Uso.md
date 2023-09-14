@@ -1,4 +1,4 @@
-##Casos de Uso Resumidos
+# Casos de Uso Resumidos
 
 1. **Criar Conta de Usuário**
    - Ator: Usuário
@@ -16,7 +16,7 @@
    - Ator: Usuário
    - Descrição: Um usuário pode editar seu perfil, incluindo nome, e-mail, avatar e senha.
 
-##Casos de uso informais
+# Casos de uso informais
 
 **Criar Competição:**
 
@@ -42,20 +42,5 @@
 
 **Descrição:** Um usuário que deseja encerrar sua participação na plataforma tem a opção de solicitar a exclusão permanente de sua conta. Para fazer isso, o usuário acessa suas configurações de perfil e encontra a opção "Excluir Conta". Ao selecionar essa opção, ele é solicitado a confirmar a exclusão, pois isso resultará na remoção completa de todos os dados associados à sua conta, incluindo informações de perfil, histórico de partidas e competições. Após a confirmação, a conta é excluída e o usuário é desconectado permanentemente da aplicação.
 
-##Casos de Uso Completos
+# Casos de Uso Completos
 
-9. **Gerenciar Times**
-   - Ator: Administrador
-   - Descrição: O administrador pode realizar operações completas de gerenciamento de times, incluindo criar, editar, excluir e visualizar informações detalhadas de times.
-
-10. **Criar Partida Agendada**
-    - Ator: Administrador
-    - Descrição: O administrador pode criar uma partida agendada, definindo data, horário e local, além de escolher os times envolvidos.
-
-11. **Acompanhar Estatísticas da Competição**
-    - Ator: Usuário
-    - Descrição: Um usuário pode acessar estatísticas detalhadas da competição, incluindo estatísticas de times, jogadores e partidas.
-
-12. **Gerenciar Premiações**
-    - Ator: Administrador
-    - Descrição: O administrador pode adicionar, editar e remover informações sobre as premiações da competição, incluindo descrição e valor.
