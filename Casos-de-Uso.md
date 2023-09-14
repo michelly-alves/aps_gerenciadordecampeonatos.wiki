@@ -91,9 +91,6 @@
 **Diversos:**
 - Certifique-se de que o processo de remoção de conta seja reversível apenas mediante uma ação explícita do usuário, para evitar exclusões acidentais.
 
-
-Aqui está um exemplo de caso de uso para o sorteio de times em uma partida em um sistema:
-
 ## 10.Sortear Times para uma Partida
 
 **Escopo:** Sistema de Gerenciamento de Competição Esportiva
@@ -137,8 +134,6 @@ Aqui está um exemplo de caso de uso para o sorteio de times em uma partida em u
 
 **Frequência de Ocorrência:**
 - A frequência de ocorrência deste caso de uso depende do agendamento de partidas e da necessidade de realizar sorteios para determinar os times participantes. Geralmente, isso ocorre antes do início de cada partida.
-
-Aqui está um exemplo de caso de uso para a edição de um time já cadastrado em um sistema:
 
 ## 11. Editar Dados de Time
 
@@ -184,8 +179,6 @@ Aqui está um exemplo de caso de uso para a edição de um time já cadastrado e
 
 **Frequência de Ocorrência:**
 - A frequência de ocorrência deste caso de uso depende da necessidade de atualizar informações do time, como mudanças na lista de competidores ou na imagem do escudo. Geralmente, os times podem precisar editar suas informações periodicamente.
-
-Claro, aqui está um exemplo de caso de uso para a filtragem de times no momento do cadastro de um campeonato por um usuário autenticado:
 
 ## 12.Filtrar Times para o Cadastro de Campeonato
 
