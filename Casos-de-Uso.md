@@ -90,3 +90,50 @@
 
 **Diversos:**
 - Certifique-se de que o processo de remoção de conta seja reversível apenas mediante uma ação explícita do usuário, para evitar exclusões acidentais.
+
+
+Aqui está um exemplo de caso de uso para o sorteio de times em uma partida em um sistema:
+
+**Nome do Caso de Uso:** Sortear Times para uma Partida
+
+**Escopo:** Sistema de Gerenciamento de Competição Esportiva
+
+**Nível:** Objetivo do Usuário
+
+**Ator Principal:** Administrador
+
+**Interessados e Interesses:**
+- Administrador: Deseja realizar o sorteio justo dos times que participarão de uma partida.
+- Times Participantes: Esperam ser sorteados de maneira justa e aleatória para as partidas.
+
+**Pré-condições:**
+- O administrador deve estar autenticado no sistema.
+- A partida deve estar agendada e pronta para o sorteio.
+- Os times participantes devem estar registrados no sistema.
+
+**Garantia de Sucesso:**
+- Os times são sorteados de forma justa e aleatória para a partida.
+
+**Cenário de Sucesso Principal:**
+1. O administrador acessa o painel de administração.
+2. O administrador seleciona a opção "Sortear Times para Partida".
+3. O sistema lista todas as partidas disponíveis para sorteio.
+4. O administrador seleciona o campeonato para a qual deseja realizar o sorteio.
+5. O sistema verifica a lista de times participantes registrados para a partida.
+6. O sistema realiza o sorteio aleatório dos times de acordo com as regras definidas.
+
+**Extensões:**
+- Se ocorrerem problemas técnicos durante o sorteio, o sistema exibe uma mensagem de erro e permite que o administrador tente o sorteio novamente.
+
+**Requisitos Especiais:**
+- O sorteio deve ser realizado de maneira verdadeiramente aleatória e justa, sem viés ou manipulação.
+
+**Lista de Variantes Tecnológicas e de Dados:**
+- O sistema deve ser capaz de gerar números aleatórios ou usar um algoritmo confiável para garantir o sorteio justo.
+
+**Métodos de Entrada e Saída e Formatos de Dados Variáveis:**
+- Entrada: Seleção da partida para sorteio.
+- Saída: Times sorteados.
+
+**Frequência de Ocorrência:**
+- A frequência de ocorrência deste caso de uso depende do agendamento de partidas e da necessidade de realizar sorteios para determinar os times participantes. Geralmente, isso ocorre antes do início de cada partida.
