@@ -11,5 +11,5 @@
 
 ## Riscos técnicos
 - **Queda dos servidores:** Servidores inacessíveis impossibilitam o uso do software
-- **Problema de conectividade**
+- **Problema de conectividade** Impossibilita o uso do software
 
