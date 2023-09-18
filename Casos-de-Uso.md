@@ -36,12 +36,11 @@
 
 - **Descrição:** Um administrador, responsável pela organização da competição, realiza o sorteio automático dos grupos. Ele acessa a ferramenta de sorteio no painel de administração e configura as regras de distribuição dos times em grupos. O sistema então gera aleatoriamente a composição dos grupos, garantindo que as equipes sejam distribuídas de maneira justa. Após o sorteio, o administrador pode revisar e ajustar os grupos, se necessário, antes de finalizar a configuração da competição.
 
-## 8. **Excluir Conta de Usuário:**
+## 8. **Login de Usuário:**
 
 - **Ator:** Usuário
 
-- **Descrição:** Um usuário que deseja encerrar sua participação na plataforma tem a opção de solicitar a exclusão permanente de sua conta. Para fazer isso, o usuário acessa suas configurações de perfil e encontra a opção "Excluir Conta". Ao selecionar essa opção, ele é solicitado a confirmar a exclusão, pois isso resultará na remoção completa de todos os dados associados à sua conta, incluindo informações de perfil, histórico de partidas e competições. Após a confirmação, a conta é excluída e o usuário é desconectado permanentemente da aplicação.
-
+- **Descrição:** Um usuário já cadastrado na plataforma tem a opção de solicitar a entrada em sua conta. Para fazer isso, o usuário insere o seu nome de usuário e senha, então a solicitação é feita, caso as credenciais estejam corretas o acesso é liberado.
 # Casos de Uso Completos
 
 ## 9. Remover Conta de Usuário
