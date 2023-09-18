@@ -2,11 +2,11 @@
 
 ## 1. **Criar Conta de Usuário**
    - Ator: Usuário
-   - Descrição: Um usuário pode criar uma conta fornecendo informações básicas, como nome, e-mail e senha.
+   - Descrição: Um usuário pode criar uma conta fornecendo informações, como nome completo, e-mail, foto de perfil, nome de usuário e senha.
 
 ## 2. **Visualizar Lista de Competições**
    - Ator: Usuário
-   - Descrição: Um usuário pode ver uma lista resumida de competições disponíveis, incluindo o nome e a descrição de cada competição.
+   - Descrição: Um usuário pode ver uma lista resumida de competições disponíveis, incluindo o nome, descrição, quantidade de times, e a premiação de cada competição.
 
 ## 3. **Registrar Resultado da Partida**
    - Ator: Administrador
@@ -22,19 +22,19 @@
 
 - **Ator:** Administrador
 
-- **Descrição:** Um administrador, que possui privilégios especiais na aplicação, pode criar uma nova competição. Para fazer isso, o administrador acessa o painel de administração, onde encontra a opção "Criar Competição". Ele preenche os campos obrigatórios, como nome, descrição, forma de competição (por exemplo, mata-mata, pontos corridos) e premiação. Após confirmar os detalhes, a competição é criada e listada na plataforma, tornando-se visível para os usuários.
+- **Descrição:** Um administrador, que possui privilégios especiais na aplicação, pode criar uma nova competição. Para fazer isso, o administrador acessa o painel de administração, onde encontra a opção "Criar Competição". Ele preenche os campos obrigatórios, como nome, descrição, forma de competição (por exemplo, mata-mata) e premiação. Após confirmar os detalhes, a competição é criada e listada na plataforma, tornando-se visível para os usuários.
 
 ## 6. **Visualizar Detalhes da Partida:**
 
 - **Ator:** Usuário
 
-- **Descrição:** Um usuário, interessado em acompanhar os detalhes de uma partida específica, navega pela aplicação até a seção de "Partidas Agendadas" ou "Partidas Realizadas". Ao selecionar uma partida de seu interesse, ele acessa uma página detalhada da partida. Nessa página, o usuário encontra informações como data, horário, local da partida, bem como estatísticas de jogadores, placar final e um registro dos momentos em que ocorreram os pontos. Isso permite que os fãs e espectadores fiquem informados sobre o desempenho das equipes e jogadores.
+- **Descrição:** Um usuário, interessado em acompanhar os detalhes de uma partida específica, navega pela aplicação até a árvore de partida. Ao selecionar uma partida de seu interesse, ele acessa uma pop-up detalhada da partida. Nessa página, o usuário encontra informações como data, horário, local da partida, bem como estatísticas de jogadores, placar final e nome da partida. Isso permite que os fãs e espectadores fiquem informados sobre o desempenho das equipes e jogadores.
 
 ## 7. **Organizar Sorteio de Grupos:**
 
 - **Ator:** Administrador
 
-- **Descrição:** Um administrador, responsável pela organização da competição, realiza o sorteio automático dos grupos. Ele acessa a ferramenta de sorteio no painel de administração e configura as regras de distribuição dos times em grupos. O sistema então gera aleatoriamente a composição dos grupos, garantindo que as equipes sejam distribuídas de maneira justa. Após o sorteio, o administrador pode revisar e ajustar os grupos, se necessário, antes de finalizar a configuração da competição.
+- **Descrição:** Um administrador, responsável pela organização da competição, realiza o sorteio automático dos grupos. Ele acessa a ferramenta de sorteio ao criar uma competição podendo cadastrar novos times ou selecionar times já cadastrados. O sistema então gera aleatoriamente a composição dos grupos, garantindo que as equipes sejam distribuídas de maneira justa.
 
 ## 8. **Login de Usuário:**
 
@@ -112,7 +112,7 @@
 
 **Cenário de Sucesso Principal:**
 1. O administrador acessa o painel de administração.
-2. O administrador seleciona a opção "Sortear Times para Partida".
+2. O administrador seleciona os times e seleciona a opção a opção "Sortear Times para Partida".
 3. O sistema lista todas as partidas disponíveis para sorteio.
 4. O administrador seleciona o campeonato para a qual deseja realizar o sorteio.
 5. O sistema verifica a lista de times participantes registrados para a partida.
