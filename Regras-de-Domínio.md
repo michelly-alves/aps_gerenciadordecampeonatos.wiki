@@ -1,0 +1,1 @@
+![](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/blob/main/Regras%20de%20dom%C3%ADnio%20-%20APS.png)
