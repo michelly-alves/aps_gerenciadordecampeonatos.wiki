@@ -1,5 +1,7 @@
 # Gerenciador de Campeonato
 
+![](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/blob/main/Telas/LOGO.png)
+
 O Gerenciador de Campeonato é um software que permite a organização e gestão eficiente de torneios esportivos de várias modalidades.
 
 ## Domínio do Software
