@@ -4,6 +4,8 @@
    - Ator: Usuário
    - Descrição: Um usuário pode criar uma conta fornecendo informações, como nome completo, e-mail, foto de perfil, nome de usuário e senha.
 
+     [Tela de Cadastro](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/wiki/Telas#cadastro)
+
 ## 2. **Visualizar Lista de Competições**
    - Ator: Usuário
    - Descrição: Um usuário pode ver uma lista resumida de competições disponíveis, incluindo o nome, descrição, quantidade de times, e a premiação de cada competição.
@@ -15,6 +17,8 @@
 ## 4. **Editar Perfil de Usuário**
    - Ator: Usuário
    - Descrição: Um usuário pode editar seu perfil, incluindo nome, e-mail, avatar e senha.
+
+     [Tela Editar Perfil](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/wiki/Telas#editar-perfil)
 
 # Casos de uso informais
 
@@ -38,9 +42,12 @@
 
 ## 8. **Login de Usuário:**
 
-- **Ator:** Usuário
+- **Ator:** Usuário 
 
 - **Descrição:** Um usuário já cadastrado na plataforma tem a opção de solicitar a entrada em sua conta. Para fazer isso, o usuário insere o seu nome de usuário e senha, então a solicitação é feita, caso as credenciais estejam corretas o acesso é liberado.
+
+  [Tela de Login](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/wiki/Telas#login)
+
 # Casos de Uso Completos
 
 ## 9. Remover Conta de Usuário
