@@ -1,1 +1,0 @@
-![](https://github.com/michelly-alves/aps_gerenciadordecampeonatos/blob/main/Diagramas%20UML/DiagramaComunicacao.png)
